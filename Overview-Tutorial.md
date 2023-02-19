@@ -18,4 +18,11 @@ Traditionally, you define a constant's value by pushing it onto the stack first.
 CONSTANT: SOME-CONST 123h \ This is how you define constants in GBForth
 ```
 
+## Colon definitions
+
+## Quotations
+
+## Conditionals
+
+
 ...
