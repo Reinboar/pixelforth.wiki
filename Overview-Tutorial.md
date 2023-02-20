@@ -18,9 +18,17 @@ Traditionally, you define a constant's value by pushing it onto the stack first.
 CONSTANT: SOME-CONST 123h \ This is how you define constants in GBForth
 ```
 
+Variables are much closer in similarity to a traditional FORTH system:
+```forth
+VARIABLE SOME-VAR  \ This is how most FORTHs define variables
+VARIABLE: SOME-VAR \ This is how GBForth defines variables
+```
+
 ## Colon definitions
+User-defined words in GBForth behave almost exactly the same as traditional FORTHs. The only difference being that there is no way to define compile-time behavior for a word within the GBForth language. Instead, you must rely on embedding Ruby code to affect code compilation. Check out [this page](/Compile-Time-Semantics) if you want to learn more about how to do that.
 
 ## Quotations
+
 
 ## Conditionals
 
